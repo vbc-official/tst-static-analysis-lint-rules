@@ -1,0 +1,17 @@
+{
+  "name": "tst-static-analysis-lint-rules",
+  "displayName": "Enforcing Team Invariants with Custom ESLint, Ruff, and Type Checks (Thực thi quy tắc nhóm với ESLint, Ruff và kiểm tra kiểu tĩnh)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tst-static-analysis-lint-rules",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Enforcing Team Invariants with Custom ESLint, Ruff, and Type Checks | Thực thi quy tắc nhóm với ESLint, Ruff và kiểm tra kiểu tĩnh - Ngăn chặn các nhóm lỗi lặp lại và vi phạm kiến trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply tst-static-analysis-lint-rules (Thực thi quy tắc nhóm với ESLint, Ruff và kiểm tra kiểu tĩnh) to my current task",
+    "Validate inputs and checklist for tst-static-analysis-lint-rules"
+  ]
+}
